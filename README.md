@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Github-banner.png" alt="Sufiyan Farooq Banner - Software & App Developer" width="100%">
+  <img src="Github-banner.png.webp" alt="Sufiyan Farooq Banner - Software & App Developer" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Sufiyan Farooq</h1>
